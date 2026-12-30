@@ -12,3 +12,9 @@ codecov
 et
 gplv
 io
+CI
+GoatCounter
+Zensical
+ID
+GPL
+RosindellEtAl2008
